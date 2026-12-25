@@ -15,4 +15,3 @@ Computer Engineering student from Istanbul, working on embedded systems, robotic
 ---
 [![](https://komarev.com/ghpvc/?username=furkanduzgun52&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
