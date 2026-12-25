@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Computer Engineering student at Üsküdar University, based in Istanbul. I enjoy building projects where software meets hardware, including an ESP32-CAM smart glasses prototype with object recognition and an Arduino-based autonomous vehicle. I also have experience in KUKA robot programming and Java Spring Boot microservices. Currently focused on embedded systems, robotics and R&D.
+Computer Engineering student from Istanbul, working on embedded systems, robotics and backend development. I love turning ideas into working prototypes.
 
 
 ## 🌐 Socials:
